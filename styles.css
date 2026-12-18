@@ -75,8 +75,6 @@ footer p { margin: 0; }
 .policy article h2 { margin-bottom: 1rem; font-size: clamp(1.65rem, 3vw, 2.2rem); letter-spacing: -0.03em; }
 .policy article p, .policy article li { color: #34423a; }
 .policy article ul { padding-left: 1.4rem; }
-.placeholder { padding: 0.12em 0.3em; background: #fff0b8; color: #4d3500; }
-
 @media (max-width: 760px) {
   .section, .policy-layout { grid-template-columns: 1fr; gap: 1.5rem; }
   .supporting { grid-column: 1; }
